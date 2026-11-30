@@ -2,7 +2,7 @@
 
 A clean, native-feeling **Windows 11 Dark Mode** theme (`#202020`) for [Pear Desktop](https://github.com/pear-devs/pear-desktop), paired with compact YouTube-style frosted glass playback controls.
 
-![Preview](./preview.png)
+![Preview](./themes/preview.png)
 
 ## Features
 
@@ -13,7 +13,7 @@ A clean, native-feeling **Windows 11 Dark Mode** theme (`#202020`) for [Pear Des
 
 ## Installation
 
-1. Download [`win11-dark.css`](./win11-dark.css) and save it in a permanent folder on your computer.
+1. Download [`win11-dark.css`](./themes/win11-dark.css) and save it in a permanent folder on your computer.
 2. Open **Pear Desktop**.
 3. Go to **Options** → **Visual Tweaks** → **Themes** → **Import Custom CSS** *(press `Alt` if the top menu bar is hidden)*.
 4. Select `win11-dark.css` and press `Ctrl + R` (or restart the app) to apply.
