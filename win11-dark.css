@@ -1,0 +1,467 @@
+/*
+ * Windows 11 Dark Theme for Pear Desktop
+ * Palette: Native Win11 Dark (#202020) + Frosted Glass Controls
+ */
+
+html:not(.style-scope) {
+    /* Core palette */
+    --win-bg-main: #202020;
+    --win-bg-titlebar: #191919;
+    --win-bg-surface: #272727;
+    --win-bg-hover: #323232;
+    --win-border: #383838;
+    --win-border-strong: #4a4a4a;
+
+    /* Frosted glass controls */
+    --yt-glass-bg: rgba(24, 24, 24, 0.55);
+    --yt-glass-bg-hover: rgba(255, 255, 255, 0.22);
+    --yt-glass-border: rgba(255, 255, 255, 0.22);
+
+    /* Typography & accents */
+    --win-text-primary: #f3f3f3;
+    --win-text-secondary: #a6a6a6;
+    --win-text-muted: #767676;
+
+    --win-accent: #60cdff;
+    --win-accent-hover: #4cc2ff;
+    --win-accent-subtle: rgba(255, 255, 255, 0.08);
+
+    --win-radius-sm: 6px;
+    --win-radius-md: 8px;
+    --win-scroll-width: 6px;
+
+    /* YouTube Music variable overrides */
+    --ytmusic-color-black1: var(--win-bg-surface) !important;
+    --ytmusic-color-black2: var(--win-bg-surface) !important;
+    --ytmusic-color-black3: var(--win-bg-surface) !important;
+    --ytmusic-color-black4: var(--win-bg-main) !important;
+    --ytmusic-background: var(--win-bg-main) !important;
+
+    --ytmusic-general-background-a: var(--win-bg-main) !important;
+    --ytmusic-general-background-b: var(--win-bg-titlebar) !important;
+    --ytmusic-general-background-c: var(--win-bg-surface) !important;
+    --ytmusic-brand-background-solid: var(--win-bg-main) !important;
+    --ytmusic-nav-bar: var(--win-bg-titlebar) !important;
+    --ytmusic-player-bar-background: var(--win-bg-titlebar) !important;
+
+    --ytmusic-color-grey1: var(--win-text-primary) !important;
+    --ytmusic-color-grey2: var(--win-text-secondary) !important;
+    --ytmusic-color-grey3: var(--win-text-muted) !important;
+    --ytmusic-color-grey4: var(--win-border) !important;
+    --ytmusic-color-grey5: var(--win-text-secondary) !important;
+
+    --ytmusic-color-white1: var(--win-text-primary) !important;
+    --ytmusic-color-white1-alpha10: rgba(255, 255, 255, 0.06) !important;
+    --ytmusic-color-white1-alpha15: rgba(255, 255, 255, 0.09) !important;
+    --ytmusic-color-white1-alpha20: rgba(255, 255, 255, 0.12) !important;
+    --ytmusic-color-white1-alpha30: rgba(255, 255, 255, 0.18) !important;
+    --ytmusic-color-white1-alpha50: rgba(255, 255, 255, 0.35) !important;
+    --ytmusic-color-white1-alpha70: var(--win-text-secondary) !important;
+
+    --yt-spec-themed-blue: var(--win-accent) !important;
+    --yt-spec-dark-blue: var(--win-accent-hover) !important;
+    --yt-spec-text-secondary: var(--win-text-secondary) !important;
+    --yt-spec-brand-link-text: var(--win-accent) !important;
+    --yt-spec-menu-background: var(--win-bg-surface) !important;
+    --yt-spec-raised-background: var(--win-bg-surface) !important;
+
+    --ytmusic-setting-item-toggle-active: var(--win-accent) !important;
+    --ytmusic-dialog-background-color: var(--win-bg-surface) !important;
+    --ytmusic-caption-1_-_color: var(--win-text-secondary) !important;
+
+    --ytmusic-scrollbar-width: var(--win-scroll-width) !important;
+    --ytd-scrollbar-width: var(--win-scroll-width) !important;
+}
+
+/* Titlebar window controls */
+i.material-icons {
+    color: var(--win-text-secondary) !important;
+    transition: color 0.15s ease !important;
+}
+
+i.material-icons:hover {
+    color: var(--win-text-primary) !important;
+}
+
+/* Desaturate YT Music brand mark */
+ytmusic-nav-bar ytmusic-logo img,
+ytmusic-nav-bar #logo img,
+ytmusic-nav-bar yt-icon.ytmusic-logo {
+    filter: saturate(0.45) brightness(0.95) !important;
+}
+
+/* User avatar ring */
+ytmusic-settings-button yt-img-shadow {
+    border-radius: 50% !important;
+    outline: 1.5px solid rgba(255, 255, 255, 0.22) !important;
+    outline-offset: 0px !important;
+}
+
+ytmusic-settings-button yt-img-shadow img {
+    border-radius: 50% !important;
+    display: block !important;
+}
+
+/* Main layout & top navigation */
+html,
+body,
+ytmusic-app,
+ytmusic-app-layout,
+#browse-page,
+ytmusic-browse-response {
+    background: var(--win-bg-main) !important;
+    background-color: var(--win-bg-main) !important;
+    color: var(--win-text-primary) !important;
+}
+
+ytmusic-nav-bar,
+#nav-bar-background,
+ytmusic-app-layout #nav-bar-background,
+ytmusic-tabs.stuck,
+ytmusic-data-bound-header-renderer {
+    background: var(--win-bg-titlebar) !important;
+    background-color: var(--win-bg-titlebar) !important;
+}
+
+ytmusic-nav-bar > .left-content,
+ytmusic-nav-bar > .center-content,
+ytmusic-nav-bar > .right-content {
+    background: transparent !important;
+}
+
+#nav-bar-divider {
+    border-color: var(--win-border) !important;
+}
+
+/* Search bar */
+ytmusic-search-box .search-container {
+    background: var(--win-bg-surface) !important;
+    border: 1px solid var(--win-border) !important;
+    border-bottom: 1px solid #555555 !important;
+    border-radius: var(--win-radius-sm) !important;
+}
+
+ytmusic-search-box[opened] .search-container {
+    background: var(--win-bg-titlebar) !important;
+    border-color: var(--win-border) !important;
+    border-bottom: 2px solid var(--win-accent) !important;
+}
+
+/* Sidebar */
+#mini-guide-background,
+#mini-guide-background.ytmusic-app-layout,
+#guide-wrapper,
+tp-yt-app-drawer #contentContainer {
+    background: var(--win-bg-main) !important;
+    border-right: 1px solid var(--win-border) !important;
+}
+
+ytmusic-guide-entry-renderer[active] tp-yt-paper-item,
+ytmusic-guide-entry-renderer[active] paper-item {
+    background: var(--win-bg-surface) !important;
+    border-radius: var(--win-radius-sm) !important;
+    border-left: 3px solid var(--win-accent) !important;
+}
+
+ytmusic-guide-entry-renderer:hover tp-yt-paper-item {
+    background: var(--win-bg-hover) !important;
+    border-radius: var(--win-radius-sm) !important;
+}
+
+ytmusic-guide-section-renderer button,
+ytmusic-guide-signin-promo-renderer button,
+#guide-wrapper yt-button-shape button {
+    background: var(--win-bg-surface) !important;
+    border: 1px solid var(--win-border) !important;
+    border-radius: var(--win-radius-sm) !important;
+    color: var(--win-text-primary) !important;
+}
+
+ytmusic-guide-section-renderer button:hover,
+#guide-wrapper yt-button-shape button:hover {
+    background: var(--win-bg-hover) !important;
+    border-color: var(--win-border-strong) !important;
+}
+
+/* Filter chips */
+ytmusic-chip-cloud-chip-renderer a {
+    background: var(--win-bg-surface) !important;
+    border: 1px solid var(--win-border) !important;
+    color: var(--win-text-primary) !important;
+    border-radius: var(--win-radius-sm) !important;
+}
+
+ytmusic-chip-cloud-chip-renderer[chip-style="STYLE_PRIMARY"] a,
+ytmusic-chip-cloud-chip-renderer a:hover {
+    background: var(--win-bg-hover) !important;
+    border-color: var(--win-border-strong) !important;
+}
+
+/* Song / Video mode toggle */
+ytmusic-av-toggle .av-toggle.ytmusic-av-toggle {
+    background: var(--win-bg-surface) !important;
+    border: 1px solid var(--win-border) !important;
+    border-radius: 999px !important;
+    padding: 2px !important;
+}
+
+ytmusic-av-toggle .song-button,
+ytmusic-av-toggle .video-button {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    border-radius: 999px !important;
+    color: var(--win-text-secondary) !important;
+}
+
+ytmusic-av-toggle[playback-mode="OMV_PREFERRED"] .video-button,
+ytmusic-av-toggle:not([playback-mode="OMV_PREFERRED"]) .song-button {
+    background: var(--win-bg-hover) !important;
+    background-color: var(--win-bg-hover) !important;
+    color: var(--win-text-primary) !important;
+}
+
+/* Carousel & history navigation arrows */
+ytmusic-carousel-shelf-basic-header-renderer yt-icon-button,
+ytmusic-nav-bar .right-content tp-yt-paper-icon-button,
+ytmusic-nav-bar .right-content yt-button-shape button {
+    width: 28px !important;
+    height: 28px !important;
+    padding: 4px !important;
+    background: var(--win-bg-surface) !important;
+    border: 1px solid var(--win-border) !important;
+    border-radius: 50% !important;
+    color: var(--win-text-primary) !important;
+}
+
+ytmusic-carousel-shelf-basic-header-renderer yt-icon-button:hover,
+ytmusic-nav-bar .right-content tp-yt-paper-icon-button:hover,
+ytmusic-nav-bar .right-content yt-button-shape button:hover {
+    background: var(--win-bg-hover) !important;
+    border-color: var(--win-border-strong) !important;
+}
+
+/* Cards & artwork */
+ytmusic-two-row-item-renderer {
+    padding: 8px !important;
+    margin: -8px !important;
+    border-radius: var(--win-radius-md) !important;
+    border: 1px solid transparent !important;
+    transition: background-color 0.16s ease, border-color 0.16s ease !important;
+}
+
+ytmusic-two-row-item-renderer:hover {
+    background: var(--win-bg-surface) !important;
+    border-color: var(--win-border) !important;
+}
+
+ytmusic-two-row-item-renderer img,
+ytmusic-responsive-list-item-renderer img,
+ytmusic-player-queue-item img,
+ytmusic-player-bar .image.ytmusic-player-bar {
+    border-radius: var(--win-radius-sm) !important;
+}
+
+/* Play & active indicator overlays */
+ytmusic-play-button-renderer {
+    --ytmusic-play-button-icon-color: #ffffff !important;
+}
+
+ytmusic-play-button-renderer .content-wrapper {
+    background: var(--yt-glass-bg) !important;
+    backdrop-filter: blur(10px) !important;
+    -webkit-backdrop-filter: blur(10px) !important;
+    border: 1px solid var(--yt-glass-border) !important;
+    border-radius: 50% !important;
+    transition: transform 0.15s ease, background-color 0.15s ease !important;
+}
+
+ytmusic-two-row-item-renderer ytmusic-play-button-renderer .content-wrapper {
+    width: 32px !important;
+    height: 32px !important;
+    min-width: 32px !important;
+    min-height: 32px !important;
+}
+
+ytmusic-two-row-item-renderer ytmusic-play-button-renderer yt-icon {
+    width: 15px !important;
+    height: 15px !important;
+}
+
+/* Compact overlays for queue & tracklists */
+ytmusic-player-queue-item ytmusic-play-button-renderer .content-wrapper,
+ytmusic-responsive-list-item-renderer ytmusic-play-button-renderer .content-wrapper {
+    width: 22px !important;
+    height: 22px !important;
+    min-width: 22px !important;
+    min-height: 22px !important;
+    background: rgba(18, 18, 18, 0.72) !important;
+    border: 1px solid rgba(255, 255, 255, 0.24) !important;
+}
+
+ytmusic-player-queue-item ytmusic-play-button-renderer yt-icon,
+ytmusic-responsive-list-item-renderer ytmusic-play-button-renderer yt-icon {
+    width: 12px !important;
+    height: 12px !important;
+}
+
+ytmusic-play-button-renderer[state="playing"] .content-wrapper,
+ytmusic-play-button-renderer[state="paused"] .content-wrapper {
+    background: rgba(18, 18, 18, 0.75) !important;
+    border: 1px solid rgba(255, 255, 255, 0.32) !important;
+    --ytmusic-play-button-icon-color: #ffffff !important;
+}
+
+ytmusic-play-button-renderer:hover .content-wrapper {
+    background: var(--yt-glass-bg-hover) !important;
+    transform: scale(1.06) !important;
+}
+
+/* Bottom player bar */
+ytmusic-player-bar {
+    background: var(--win-bg-titlebar) !important;
+    border-top: 1px solid var(--win-border) !important;
+}
+
+#progress-bar.ytmusic-player-bar {
+    --paper-slider-active-color: var(--win-accent) !important;
+    --paper-slider-knob-color: var(--win-accent) !important;
+    --paper-slider-container-color: var(--win-border) !important;
+}
+
+#play-pause-button {
+    width: 34px !important;
+    height: 34px !important;
+    padding: 6px !important;
+    background: rgba(255, 255, 255, 0.1) !important;
+    border: 1px solid rgba(255, 255, 255, 0.16) !important;
+    border-radius: 50% !important;
+    color: var(--win-text-primary) !important;
+}
+
+#play-pause-button yt-icon {
+    width: 18px !important;
+    height: 18px !important;
+}
+
+#play-pause-button:hover {
+    background: rgba(255, 255, 255, 0.18) !important;
+}
+
+/* Player page & queue */
+ytmusic-player-page {
+    background: var(--win-bg-main) !important;
+}
+
+ytmusic-player-queue-item[selected] {
+    background: var(--win-bg-surface) !important;
+    border-left: 2px solid var(--win-accent) !important;
+    border-radius: var(--win-radius-sm) !important;
+}
+
+ytmusic-player-queue-item[selected] .song-title {
+    color: #ffffff !important;
+}
+
+ytmusic-player-queue-item:hover {
+    background: var(--win-bg-hover) !important;
+    border-radius: var(--win-radius-sm) !important;
+}
+
+/* Scrollbars */
+::-webkit-scrollbar {
+    width: 6px !important;
+    height: 6px !important;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent !important;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #454545 !important;
+    border-radius: 999px !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #606060 !important;
+}
+
+/* Context menus, dropdowns & dialogs */
+tp-yt-iron-dropdown #contentWrapper,
+ytmusic-menu-popup-renderer,
+ytmusic-multi-page-menu-renderer,
+tp-yt-paper-listbox {
+    background: var(--win-bg-surface) !important;
+    background-color: var(--win-bg-surface) !important;
+    border: 1px solid var(--win-border) !important;
+    border-radius: var(--win-radius-md) !important;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.55) !important;
+    padding: 4px !important;
+}
+
+ytmusic-menu-service-item-renderer,
+ytmusic-menu-navigation-item-renderer,
+ytmusic-toggle-menu-service-item-renderer,
+tp-yt-paper-listbox tp-yt-paper-item,
+tp-yt-paper-listbox paper-item {
+    background: transparent !important;
+    border-radius: var(--win-radius-sm) !important;
+    margin: 2px 0 !important;
+    color: var(--win-text-primary) !important;
+    transition: background-color 0.12s ease !important;
+}
+
+ytmusic-menu-service-item-renderer:hover,
+ytmusic-menu-navigation-item-renderer:hover,
+ytmusic-toggle-menu-service-item-renderer:hover,
+tp-yt-paper-listbox tp-yt-paper-item:hover,
+tp-yt-paper-listbox paper-item:hover {
+    background: var(--win-bg-hover) !important;
+}
+
+tp-yt-paper-dialog,
+ytmusic-dialog,
+ytmusic-add-to-playlist-renderer,
+ytmusic-playlist-form,
+ytmusic-setting-dialog-renderer,
+yt-confirm-dialog-renderer {
+    background: var(--win-bg-surface) !important;
+    background-color: var(--win-bg-surface) !important;
+    border: 1px solid var(--win-border) !important;
+    border-radius: var(--win-radius-md) !important;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.65) !important;
+    color: var(--win-text-primary) !important;
+}
+
+ytmusic-add-to-playlist-renderer .header,
+ytmusic-dialog .header,
+tp-yt-paper-dialog .buttons {
+    border-color: var(--win-border) !important;
+}
+
+tp-yt-paper-dialog input,
+tp-yt-paper-dialog textarea,
+ytmusic-playlist-form input {
+    background: var(--win-bg-titlebar) !important;
+    border: 1px solid var(--win-border) !important;
+    border-bottom: 1px solid #555555 !important;
+    border-radius: var(--win-radius-sm) !important;
+    color: var(--win-text-primary) !important;
+    padding: 6px 10px !important;
+}
+
+tp-yt-paper-dialog input:focus,
+tp-yt-paper-dialog textarea:focus {
+    border-bottom: 2px solid var(--win-accent) !important;
+    outline: none !important;
+}
+
+tp-yt-paper-toast {
+    background: var(--win-bg-surface) !important;
+    border: 1px solid var(--win-border) !important;
+    border-radius: var(--win-radius-md) !important;
+    color: var(--win-text-primary) !important;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5) !important;
+}
